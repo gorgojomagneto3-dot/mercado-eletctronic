@@ -1,0 +1,51 @@
+---
+import { Zap, ShieldCheck, MapPin, MessageSquare } from 'lucide-react';
+
+const benefits = [
+  {
+    icon: Zap,
+    title: "Entrega Inmediata",
+    description: "Si pides hoy, recibes hoy. Sin esperas eternas ni couriers lentos en Lima Norte.",
+    color: "bg-blue-50 text-primary"
+  },
+  {
+    icon: ShieldCheck,
+    title: "Garantía Real",
+    description: "15 días de garantía con cambio directo por fallas de fábrica. Sin procesos complicados.",
+    color: "bg-green-50 text-secondary"
+  },
+  {
+    icon: MapPin,
+    title: "Prueba y Paga",
+    description: "No arriesgues tu dinero. Prueba el producto en el punto de encuentro y paga luego.",
+    color: "bg-orange-50 text-accent"
+  },
+  {
+    icon: MessageSquare,
+    title: "Atención 24/7",
+    description: "Estamos para ayudarte por WhatsApp en cualquier momento. Soporte post-venta incluido.",
+    color: "bg-purple-50 text-purple-600"
+  }
+];
+---
+
+<section id="beneficios" class="py-24 relative overflow-hidden">
+  <div class="container mx-auto px-4 relative z-10">
+    <div class="text-center max-w-2xl mx-auto mb-16">
+      <h2 class="text-4xl font-bold mb-4">¿Por qué comprar con <span class="text-primary">nosotros</span>?</h2>
+      <p class="text-gray-500 text-lg">Nos enfocamos en darte la mejor experiencia de compra, rápida, segura y local.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      {benefits.map(benefit => (
+        <div class="bg-white p-8 rounded-3xl shadow-premium border border-gray-50 transition-all hover:-translate-y-2 group">
+          <div class={`${benefit.color} w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform`}>
+            <benefit.icon size={32} />
+          </div>
+          <h3 class="text-xl font-bold mb-3">{benefit.title}</h3>
+          <p class="text-gray-500 leading-relaxed text-sm">{benefit.description}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

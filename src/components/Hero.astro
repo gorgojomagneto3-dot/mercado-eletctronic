@@ -1,0 +1,79 @@
+---
+import { ArrowRight, Truck, ShieldCheck, CreditCard } from 'lucide-react';
+---
+
+<section id="inicio" class="relative pt-32 pb-20 overflow-hidden">
+  <!-- Background Accents -->
+  <div class="absolute top-0 right-0 -z-10 w-1/3 h-1/3 bg-primary/5 blur-[120px] rounded-full"></div>
+  <div class="absolute bottom-0 left-0 -z-10 w-1/4 h-1/4 bg-blue-400/5 blur-[100px] rounded-full"></div>
+
+  <div class="container mx-auto px-4">
+    <div class="max-w-4xl mx-auto text-center space-y-8">
+      <div class="inline-flex items-center gap-2 bg-blue-50 text-primary px-4 py-1.5 rounded-full text-sm font-bold border border-blue-100 animate-fade-in">
+        <span class="relative flex h-2 w-2">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
+        </span>
+        Stock Disponible en Puente Piedra
+      </div>
+
+      <h1 class="text-5xl md:text-7xl font-bold tracking-tight text-gray-900">
+        Potencia tu Tecnología en <span class="text-primary">Lima Norte</span>
+      </h1>
+
+      <p class="text-xl text-gray-600 max-w-2xl mx-auto leading-relaxed">
+        Los mejores cargadores, audífonos y gadgets con entrega hoy mismo. Calidad garantizada para que nunca dejes de estar conectado.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center pt-4">
+        <a href="#catalogo" class="btn-primary flex items-center justify-center gap-2 text-lg">
+          Ver Catálogo <ArrowRight size={20} />
+        </a>
+        <a href="https://wa.me/51944507095" class="bg-white border-2 border-gray-100 px-6 py-3 rounded-xl font-semibold hover:border-primary hover:text-primary transition-all flex items-center justify-center gap-2 text-lg shadow-sm">
+          Preguntar por WhatsApp
+        </a>
+      </div>
+
+      <!-- Quick Benefits -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-12">
+        <div class="flex items-center gap-4 bg-white p-4 rounded-2xl shadow-premium border border-gray-50">
+          <div class="bg-blue-50 p-3 rounded-xl text-primary">
+            <Truck size={24} />
+          </div>
+          <div class="text-left">
+            <p class="font-bold text-sm">Entrega HOY</p>
+            <p class="text-xs text-gray-500">En Puente Piedra</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4 bg-white p-4 rounded-2xl shadow-premium border border-gray-50">
+          <div class="bg-green-50 p-3 rounded-xl text-secondary">
+            <ShieldCheck size={24} />
+          </div>
+          <div class="text-left">
+            <p class="font-bold text-sm">Garantía 15 Días</p>
+            <p class="text-xs text-gray-500">Cambio directo</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4 bg-white p-4 rounded-2xl shadow-premium border border-gray-50">
+          <div class="bg-orange-50 p-3 rounded-xl text-accent">
+            <CreditCard size={24} />
+          </div>
+          <div class="text-left">
+            <p class="font-bold text-sm">Prueba y Paga</p>
+            <p class="text-xs text-gray-500">Pago contra entrega</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  @keyframes fade-in {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .animate-fade-in {
+    animation: fade-in 0.8s ease-out forwards;
+  }
+</style>

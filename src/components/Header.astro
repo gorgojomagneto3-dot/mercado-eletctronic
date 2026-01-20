@@ -1,0 +1,43 @@
+---
+import { Smartphone, Menu, X, ShoppingCart } from 'lucide-react';
+---
+
+<header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" id="main-header">
+  <div class="glass border-b border-gray-200">
+    <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="/" class="flex items-center gap-2 group">
+        <div class="bg-primary p-2 rounded-lg text-white group-hover:rotate-12 transition-transform">
+          <Smartphone size={24} />
+        </div>
+        <span class="text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary to-blue-400">
+          David Accesorios
+        </span>
+      </a>
+
+      <nav class="hidden md:flex gap-8 items-center text-sm font-semibold">
+        <a href="#inicio" class="text-text hover:text-primary transition-colors">Inicio</a>
+        <a href="#catalogo" class="text-text hover:text-primary transition-colors">Catálogo</a>
+        <a href="#beneficios" class="text-text hover:text-primary transition-colors">Beneficios</a>
+        <a href="#zonas" class="text-text hover:text-primary transition-colors">Zonas</a>
+      </nav>
+
+      <div class="flex items-center gap-4">
+        <a href="https://wa.me/51944507095" class="bg-secondary/10 text-secondary-dark px-4 py-2 rounded-full text-sm font-bold flex items-center gap-2 hover:bg-secondary/20 transition-all">
+          <span class="w-2 h-2 bg-secondary rounded-full animate-pulse"></span>
+          WhatsApp Online
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<script>
+  const header = document.getElementById('main-header');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) {
+      header?.classList.add('shadow-lg');
+    } else {
+      header?.classList.remove('shadow-lg');
+    }
+  });
+</script>
